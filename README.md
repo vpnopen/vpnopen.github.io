@@ -1,4 +1,4 @@
-# Open VPN | 12月9日20.9M/S|免费Singbox节点/Shadowrocket节点/Clash节点/SSR节点/V2ray节点订阅节点分享  更新时间 2026-12-09 11:56:42
+# Open VPN | 12月16日21M/S|免费Singbox节点/Shadowrocket节点/Clash节点/SSR节点/V2ray节点订阅节点分享  更新时间 2026-12-16 11:51:16
 所有免费clash节点都爬取自网络，请勿用于非法用途 。节点地址：<a href="https://vpnopen.github.io" target="_blank">点击跳转</a>
 
 ## clash使用教程：
@@ -9,23 +9,23 @@
 
 ### 免费Clash节点订阅链接
 
-- https://vpnopen.github.io/uploads/2026/12/0-20261209.yaml
-- https://vpnopen.github.io/uploads/2026/12/1-20261209.yaml
-- https://vpnopen.github.io/uploads/2026/12/2-20261209.yaml
-- https://vpnopen.github.io/uploads/2026/12/3-20261209.yaml
-- https://vpnopen.github.io/uploads/2026/12/4-20261209.yaml
+- https://vpnopen.github.io/uploads/2026/12/0-20261216.yaml
+- https://vpnopen.github.io/uploads/2026/12/1-20261216.yaml
+- https://vpnopen.github.io/uploads/2026/12/2-20261216.yaml
+- https://vpnopen.github.io/uploads/2026/12/3-20261216.yaml
+- https://vpnopen.github.io/uploads/2026/12/4-20261216.yaml
 
 ### 免费V2ray节点订阅链接
 
-- https://vpnopen.github.io/uploads/2026/12/0-20261209.txt
-- https://vpnopen.github.io/uploads/2026/12/1-20261209.txt
-- https://vpnopen.github.io/uploads/2026/12/2-20261209.txt
-- https://vpnopen.github.io/uploads/2026/12/3-20261209.txt
-- https://vpnopen.github.io/uploads/2026/12/4-20261209.txt
+- https://vpnopen.github.io/uploads/2026/12/0-20261216.txt
+- https://vpnopen.github.io/uploads/2026/12/1-20261216.txt
+- https://vpnopen.github.io/uploads/2026/12/2-20261216.txt
+- https://vpnopen.github.io/uploads/2026/12/3-20261216.txt
+- https://vpnopen.github.io/uploads/2026/12/4-20261216.txt
 
 ### 免费Sing-box节点订阅链接
 
-- https://vpnopen.github.io/uploads/2026/12/20261209.json
+- https://vpnopen.github.io/uploads/2026/12/20261216.json
 
 ## 更多Clash节点订阅 ：
 
